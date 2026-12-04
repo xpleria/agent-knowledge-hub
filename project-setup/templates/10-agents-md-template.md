@@ -22,7 +22,7 @@
 <!-- Canonical section: found by this heading, updated in place, never duplicated. Full rules: docs/README.md ("Documentation conventions") and agent-docs/README.md. -->
 
 - **`docs/` holds settled facts:** normative (rules, requirements, accepted decisions) and descriptive (what the code, tests and tooling do now). Never status, plans or proposals. Tiers in authority order: `<01-…/>`, `<02-…/>`, and so on. A higher tier governs a lower one.
-- **`agent-docs/` holds the work lifecycle:** `01-lore/` lessons (living; obsolete statements are replaced), `02-forge/` active topics (status only in each progress file), `03-horizon/` future work, `04-chronicle/` a thin register of closed topics.
+- **`agent-docs/` holds the work lifecycle:** `01-lore/` lessons (living; obsolete statements are replaced), `02-forge/` active topics (status only in each progress file; lessons in each topic's active-lore file, woven into `01-lore/` at close-out), `03-horizon/` future work, `04-chronicle/` a thin register of closed topics.
 
 Before a task: read `docs/README.md` and the tier files the task touches; check `agent-docs/02-forge/00-forge-index.md` for an active topic covering it, and continue that topic; check `agent-docs/01-lore/00-lore-index.md` for lessons in the subject area.
 

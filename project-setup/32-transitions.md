@@ -12,10 +12,10 @@ happens without a sign-off (see [31-sign-off-rules.md](31-sign-off-rules.md)).
 | Sign-off | Transition |
 | --- | --- |
 | Commencement | Create the forge topic folder with its index, or move the topic in from `03-horizon/` and delete the horizon item. Other forge files follow as needed (see [33-forge-topic-file-set.md](33-forge-topic-file-set.md)). |
-| Acceptance | Weave: (1) verified facts about the result go to `docs/`; (2) lessons, rationale and pitfalls go to `01-lore/` (see [36-lore-rules.md](36-lore-rules.md)); (3) any deferred remainder goes to `03-horizon/`; (4) a thin chronicle entry is written; (5) process material (logs, step tracking, transient status, deploy records) is shed; (6) the forge topic folder is deleted. |
+| Acceptance | Weave: (1) verified facts about the result go to `docs/`; (2) from the topic's active lore, the lessons, rationale and pitfalls still relevant go to `01-lore/` (see [36-lore-rules.md](36-lore-rules.md)); (3) any deferred remainder goes to `03-horizon/`; (4) a thin chronicle entry is written; (5) process material (logs, step tracking, transient status, deploy records) is shed; (6) the forge topic folder is deleted. |
 | Partial acceptance | Weave only the accepted part, as in acceptance. The rest stays in forge, or goes to horizon if the owner defers it. The chronicle entry names the accepted part. |
-| Deferral | Move the topic to `03-horizon/` with its remaining state summarised, and move its lessons so far to lore. Paused work is not deferred (see [26-status-vocabulary.md](26-status-vocabulary.md)). |
-| Cancellation | Move its lessons to lore, write a chronicle entry, and shed the rest. |
+| Deferral | Move the topic to `03-horizon/` with its remaining state summarised, and weave the still-relevant lessons from its active lore into lore. Paused work is not deferred (see [26-status-vocabulary.md](26-status-vocabulary.md)). |
+| Cancellation | Weave the still-relevant lessons from its active lore into lore, write a chronicle entry, and shed the rest. |
 
 ## Rules that apply to every transition
 
