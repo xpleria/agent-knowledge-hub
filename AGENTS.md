@@ -57,6 +57,10 @@ project rules, item IDs, product names or credentials. Exception: a recall entry
   [practices/owner-words-in-docs.md](practices/owner-words-in-docs.md).
 - Every folder has a `00-*-index.md`; add a row in the same change as the page. The hub
   root is entered through `README.md`.
+- Every page carries `classification: [ATTN-PUBLIC]` on its own line after the H1 title
+  (AGENTS.md is exempt). Only exactly ATTN-PUBLIC is publishable; unlabelled counts as
+  ATTN-PROTECTED. See
+  [practices/information-classification.md](practices/information-classification.md).
 
 ## Git rules
 
@@ -64,3 +68,5 @@ project rules, item IDs, product names or credentials. Exception: a recall entry
 - No remote and no push unless the owner says so. Never force-push.
 - Never discard work with checkout, restore or reset; use `git stash push -u -m <name>`.
 - Never write secrets, tokens or `.env` contents here.
+- Install the pre-push hook (`python tools/sanitize/install_hook.py`) and keep the public
+  gate green: tip with `--labels`, and `--history`. Never allowlist a tip finding.
