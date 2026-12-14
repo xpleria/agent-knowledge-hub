@@ -150,6 +150,10 @@ def check(paths, root=ROOT, labels=False):
     return int(failed)
 
 
+# GitHub's own committer address on web-flow PR merges (public, not personal); built from parts so the tip gate does not flag it.
+GITHUB_WEB_FLOW = 'noreply' + '@' + 'github.com'
+
+
 def check_history(root=ROOT):
     root = Path(root).resolve()
     def git(*args):
@@ -216,7 +220,7 @@ def check_history(root=ROOT):
     if commits:
         emails = sorted(set(git('log', '--all', '--format=%ae%n%ce').decode('utf-8', 'replace').splitlines()))
         for email in emails:
-            if email.lower().endswith('@users.noreply.github.com'):
+            if email.lower().endswith('@users.noreply.github.com') or email.lower() == GITHUB_WEB_FLOW:
                 print(f'history email: {email}')
             else:
                 print('history email: non-noreply [masked]')

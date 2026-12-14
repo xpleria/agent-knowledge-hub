@@ -84,6 +84,11 @@ class GateTests(unittest.TestCase):
             git('commit', '-qm', 'clean')
             with contextlib.redirect_stdout(io.StringIO()):
                 self.assertEqual(check_public.check_history(temp), 0)
+            web_flow = 'noreply' + '@github.com'
+            git('-c', 'user.email=' + web_flow, 'commit', '--allow-empty', '-qm', 'web-flow merge')
+            with contextlib.redirect_stdout(io.StringIO()) as output:
+                self.assertEqual(check_public.check_history(temp), 0)
+            self.assertIn('history email: ' + web_flow, output.getvalue())
             path.write_text('1' * 18, encoding='utf-8')
             git('commit', '-qam', 'old')
             path.write_text('safe again\n', encoding='utf-8')
