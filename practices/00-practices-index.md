@@ -19,6 +19,7 @@ These habits apply in any project. A project's own rules override them.
 - Writing or reviewing a test: read [test-design.md](test-design.md), then [test-harness-and-inputs.md](test-harness-and-inputs.md).
 - Measuring a layout or a fix: read [measurement-and-probes.md](measurement-and-probes.md).
 - Judging a reviewer's claims or a progress report: read [review-adjudication.md](review-adjudication.md).
+- Choosing a model for a role: read [model-evaluation.md](model-evaluation.md); for crews, see [../crew/00-crew-index.md](../crew/00-crew-index.md).
 - Using a local `.ref/` folder: read [shared-ref-area.md](shared-ref-area.md).
 - Labelling a file or checking a repository before it goes public: read [information-classification.md](information-classification.md).
 
@@ -38,6 +39,7 @@ These habits apply in any project. A project's own rules override them.
 | [test-harness-and-inputs.md](test-harness-and-inputs.md) | How should a harness drive the rules, and what fixtures or random inputs count as coverage? |
 | [measurement-and-probes.md](measurement-and-probes.md) | How do I measure so the number could have been wrong, and attribute it to a change? |
 | [review-adjudication.md](review-adjudication.md) | How do I judge a reviewer's claim, write a review note, and measure progress? |
+| [model-evaluation.md](model-evaluation.md) | How do I evaluate candidate models for a crew role on my own task set? |
 | [shared-ref-area.md](shared-ref-area.md) | What may a local `.ref/` folder hold, and what must never go in it? |
 | [owner-words-in-docs.md](owner-words-in-docs.md) | How do I ask the owner, and where may owner words appear in a project? |
 | [information-classification.md](information-classification.md) | Which labels decide what may enter a public repository, and how does the gate enforce them? |
