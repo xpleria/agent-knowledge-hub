@@ -11,7 +11,7 @@ jobs:
         with:
           python-version: "3.12"
       - run: python -m unittest discover -s tools/sanitize/tests -v
-      - run: python tools/sanitize/check_public.py
+      - run: python tools/sanitize/check_public.py --labels
         env:
           AKH_DENYLIST: ${{ secrets.AKH_DENYLIST }}
       - run: python tools/sanitize/check_public.py --history
