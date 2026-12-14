@@ -28,6 +28,7 @@ never links back.
 - A topic moves only after the owner signs off. Record each sign-off in the Sign-off field of the topic index or register entry: the date, a reference (message, link, commit or PR), and any neutral qualifier.
 - A closed topic gets a chronicle entry, written before its forge folder is deleted.
 - Status lives only in a topic's progress file. Keep it to current state and next actions.
+- Every forge topic keeps an **active lore** file, `NN-<slug>-active-lore.md`: lessons, pitfalls, rejected options and rationale learned while the topic runs, updated in the same session they are learned. It is the topic's working lore; `01-lore/` is the permanent lore.
 - No runnable code, generated files or engine sidecars in this tree.
 - Naming, numbering, indexes, headers and code citation follow the "Documentation conventions" section of [`../docs/README.md`](../docs/README.md). Do not copy them here.
 
@@ -36,10 +37,10 @@ never links back.
 | Owner sign-off | Transition |
 | --- | --- |
 | Commencement | Create the forge topic with its index, or move it in from `03-horizon/` and delete the horizon item. |
-| Acceptance | Weave: facts to `docs/`, lessons to `01-lore/`, any deferred remainder to `03-horizon/`. Write the chronicle entry, then delete the forge topic. |
+| Acceptance | Weave: facts to `docs/`; from the topic's active lore, the still-relevant lessons to `01-lore/`; any deferred remainder to `03-horizon/`. Write the chronicle entry, then delete the forge topic. |
 | Partial acceptance | Weave only the accepted part. The rest stays in forge, or goes to `03-horizon/` if deferred. |
-| Deferral | Move the topic to `03-horizon/` with its remaining state summarised. Its lessons so far go to `01-lore/`. |
-| Cancellation | Lessons go to `01-lore/`. Write the chronicle entry. Shed the rest. |
+| Deferral | Move the topic to `03-horizon/` with its remaining state summarised. The still-relevant lessons from its active lore go to `01-lore/`. |
+| Cancellation | The still-relevant lessons from its active lore go to `01-lore/`. Write the chronicle entry. Shed the rest. |
 
 Each transition happens in the same session as its sign-off. Passing tests and your own
 judgement are not sign-off.
