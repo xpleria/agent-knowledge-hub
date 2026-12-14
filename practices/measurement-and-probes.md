@@ -1,5 +1,7 @@
 # Measurement and probes: a number must be able to be wrong
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How do I measure a layout or behaviour so that the number describes a state a user reaches, and the measurement could have failed?
 - **Keywords:** probe, measurement, baseline, reproduce, override, recomputed, silently ignored parameter, attribution, 2x2, combined change, base commit, detached worktree, regression, text measurement, geometry, image
 - **Status:** current

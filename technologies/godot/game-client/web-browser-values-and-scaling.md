@@ -1,5 +1,7 @@
 # Web browser values, persisted values and scaling (technology: Godot 4.x, facet: game client, observed on 4.7)
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot, facet game client: how should a Web build read the browser's size and preferences, how are stored values checked before they reach JavaScript, and how is a web-only expression tested?
 - **Keywords:** Godot 4, Web export, JavaScriptBridge, window.screen, innerWidth, CSS pixels, DisplayServer, DPI, screen size, OS.is_user_preference, reduced motion, Object.defineProperty, stub, node --check, persisted value, enum, interpolation, orientation
 - **Status:** current

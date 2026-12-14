@@ -1,5 +1,7 @@
 # Godot shared facet index
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot, facet shared: which Godot traps apply to every facet of the technology (language, test framework and host), and which page holds each?
 - **Keywords:** Godot, shared, GDScript, GUT, Windows, Git Bash, traps, index, facet, cross-facet
 - **Status:** current

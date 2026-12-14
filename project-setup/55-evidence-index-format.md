@@ -1,5 +1,7 @@
 # Evidence index format
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What columns does an evidence index carry, and what does each row record?
 - **Keywords:** evidence index, 00 evidence index, columns, file, what it shows, cited by, how produced, command, commit, tool path, one row per file, sign-off none
 - **Status:** current

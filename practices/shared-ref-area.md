@@ -1,5 +1,7 @@
 # Shared .ref area: local reference material, never authority
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What is a project's local `.ref/` exchange area, what may it hold, and what may never go into it?
 - **Keywords:** .ref, shared reference, local only, gitignored, README, excerpt, handoff, prompt, reference not authorization, secrets, hidden information, snapshot, cite
 - **Status:** current

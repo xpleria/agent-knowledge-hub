@@ -1,5 +1,7 @@
 # Lifecycle and acceptance
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How does work move between future, active, accepted and cancelled states, and when do the settled-facts docs get updated?
 - **Keywords:** lifecycle, acceptance, sign-off, commencement, deferral, cancellation, forge, horizon, chronicle, lore, progress file, docs timing, pending list, awaiting owner check, woven lessons, status wording
 - **Status:** current

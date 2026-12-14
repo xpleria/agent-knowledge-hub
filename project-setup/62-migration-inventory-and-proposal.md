@@ -1,5 +1,7 @@
 # Migration inventory and the owner proposal
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What does a migration's read-only inventory record for each file, and what must the proposal contain before the owner approves it?
 - **Keywords:** inventory, kind, state, verify, inbound references, conflicts, proposal, mapping table, target tree, transitions, reference-update list, agent-instruction change, owner approval, Phase 1, Phase 2
 - **Status:** current

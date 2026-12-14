@@ -1,5 +1,7 @@
 # Web export runtime checks and evidence (technology: Godot 4.x, facet: game client, observed on 4.7)
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot, facet game client: what does each check of a deployed Web build prove, and how do you check that a fix is live in the shipped code?
 - **Keywords:** Godot 4, Web export, release pack, index.pck, GDScript bytecode, grep, version label, compressed pack, crossOriginIsolated, status overlay, canvas, headless Chromium, CDP, runtime check, evidence level
 - **Status:** current

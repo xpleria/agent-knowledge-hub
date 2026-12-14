@@ -1,5 +1,7 @@
 # Web export toolchain (technology: Godot 4.x, facet: game client, observed on 4.7)
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot, facet game client: which editor build and export-template set does a Web export need, and what does Godot refuse when they are wrong?
 - **Keywords:** Godot 4, Web export, Mono, .NET, C#, export templates, non-mono, .stable, .stable.mono, APPDATA, export_templates, editor banner, Windows Desktop export, runtime dependency
 - **Status:** current

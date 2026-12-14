@@ -1,0 +1,2 @@
+# History allowlist: accepted findings in OLD blobs only, matched as <blob-sha>:<line>:<rule>  # justification.
+# A stale entry fails the scan; never add tip findings. New entries need an owner decision.

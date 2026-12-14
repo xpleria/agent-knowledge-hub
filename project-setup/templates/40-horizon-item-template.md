@@ -1,5 +1,7 @@
 # Horizon item: <Topic name>
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What is this future work, and what must be settled before it starts?
 - **Keywords:** <topic slug>, horizon, deferred, idea, future work, origin, constraints, prerequisites, <other searchable terms>
 - **Status:** <horizon: deferred | idea>

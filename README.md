@@ -1,5 +1,7 @@
 # Agent knowledge hub
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What is this hub, where does an agent start, and what does each folder hold?
 - **Keywords:** hub, entry file, start here, index, map, recall, roles, practices, project-setup, technologies, boundary
 - **Status:** current

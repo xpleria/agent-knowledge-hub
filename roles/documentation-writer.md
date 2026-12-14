@@ -1,5 +1,7 @@
 # Documentation writer: settled facts, tracked work, owner decisions
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What does a documentation writer record as settled fact, what waits for owner acceptance, and how are owner decisions recorded without quoting the owner?
 - **Keywords:** documentation writer, docs, agent-docs, progress file, pending list, acceptance, awaiting owner check, neutral wording, decision date, quote conversion, proposed, decided, pointer stub, horizon, open question, status wording
 - **Status:** current

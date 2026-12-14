@@ -1,5 +1,7 @@
 # Migrating an existing project into the two trees
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which starting situation does an existing project have, and which migration path applies to it?
 - **Keywords:** migrate, migration, existing project, case A, case B, case C, case D, Phase 0, classify, loose documentation, PLAN.md, TODO.md, NOTES.md, notes, wiki, design, stop and ask
 - **Status:** current

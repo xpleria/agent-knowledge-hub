@@ -1,5 +1,7 @@
 # One writer per working tree
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How do several agents share one repository without tangling each other's edits, commits or deploys?
 - **Keywords:** one writer, working tree, parallel agents, concurrent edit, file ownership, disjoint files, collision, read-only inspection, observer, in flight, CRLF, LF, line endings
 - **Status:** current

@@ -1,5 +1,7 @@
 # Evidence and verification
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What evidence must back a claim that work is done, and how should a report word what was and was not verified?
 - **Keywords:** evidence, verification, claim, self-report, landed, done, git log, git status, diff, hash, test output, not verified, non-reproduction, report wording
 - **Status:** current

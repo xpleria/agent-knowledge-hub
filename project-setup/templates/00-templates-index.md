@@ -1,5 +1,7 @@
 # Templates index
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which starter files can an agent copy into a new project, and what does each one hold?
 - **Keywords:** templates, starter, AGENTS.md, agent-docs README, forge index, forge progress, horizon item, chronicle entry, copy, placeholders, bootstrap
 - **Status:** current

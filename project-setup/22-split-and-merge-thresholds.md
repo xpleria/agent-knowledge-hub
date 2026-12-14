@@ -1,5 +1,7 @@
 # Split and merge thresholds
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** At what size or shape does a project's file, folder or index get split, promoted, grouped, collapsed or merged?
 - **Keywords:** thresholds, split, promote, group, collapse, merge, 300 lines, 12 entries, 150 lines, default, override, Documentation conventions, page size, 25 to 60 lines, hub pages, exemption, decision records, single source
 - **Status:** current

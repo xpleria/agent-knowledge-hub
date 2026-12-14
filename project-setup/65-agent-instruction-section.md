@@ -1,5 +1,7 @@
 # Agent-instruction section: placement and reconciling existing content
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Where does the documentation section go when several agent files exist, and how is existing agent-file content reconciled with it?
 - **Keywords:** agent-instruction section, Documentation and work tracking, placement, verbatim copy, defer, import, CLAUDE.md, AGENTS.md, idempotent, heading, reconcile, re-path, replace, Project, Working practices, Definition of done
 - **Status:** current

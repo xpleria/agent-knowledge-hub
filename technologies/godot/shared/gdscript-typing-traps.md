@@ -1,5 +1,7 @@
 # GDScript typing traps (technology: Godot 4.x, facet: shared, observed on 4.7)
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot, facet shared (applies to every facet): which GDScript static-typing, value and class behaviours have caught a Godot project out, and what is the safe pattern for each?
 - **Keywords:** GDScript, static typing, typed Array, Array.assign, str(false), truthy, Variant, type inference, typed export, inner class, .tres, sub-resource, monkey-patch, subclass, built-in method, Godot 4
 - **Status:** current

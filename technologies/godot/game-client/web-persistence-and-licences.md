@@ -1,5 +1,7 @@
 # Web persistence and bundled licences (technology: Godot 4.x, facet: game client, observed on 4.7)
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot, facet game client: what does a Web deploy leave behind on the host, and how must bundled third-party licence texts reach the build?
 - **Keywords:** Godot 4, Web export, progressive web app, PWA, service worker, manifest, stale cache, remote files, FTP, licence, OFL, SIL Open Font License, include_filter, export filter, all_resources, licence texts, About screen
 - **Status:** current

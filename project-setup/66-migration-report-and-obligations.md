@@ -1,5 +1,7 @@
 # Migration report and standing obligations after migration
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What does the final migration report contain, and which obligations hold for the project after the migration?
 - **Keywords:** report, final report, case, tree, moved, woven, promoted, shed, relocated, transitions, sign-off references, verification output, unresolved, unverified, standing obligations, progress file, conformant
 - **Status:** current

@@ -1,5 +1,7 @@
 # Tester: exercise the user's action and report exactly what was shown
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What must a tester exercise to show a fix works, which claims may the report make, and what must it say was not verified?
 - **Keywords:** tester, end-user action, timing, wall-clock delay, injected clock, skip flag, retry, CI, intermittent, fresh layout, orientation, red test, mutation check, full suite, harness, false red, screenshot, device steps, served hash, non-reproduction, evidence level
 - **Status:** current

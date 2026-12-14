@@ -1,10 +1,12 @@
 # Auto-denied recursive delete stopped a delegated run
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Why did a delegated run stop when it tried a recursive delete, and what should a brief say instead?
 - **Keywords:** rm -rf, recursive delete, denied, approval, auto-deny, screenshots, cleanup, brief, stop
 - **Status:** current
 - **Updated:** 2026-11-01
-- **Source project:** ganvchi-court
+- **Source project:** a multiplayer Godot game
 
 ## What happened
 

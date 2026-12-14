@@ -1,9 +1,11 @@
 # Practices index
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which cross-project working habits apply to delegation, evidence, git safety, testing and owner communication?
 - **Keywords:** practices, delegation, brief, evidence, verification, git safety, stash, one writer, screenshots, owner question, owner words, neutral wording, acceptance
 - **Status:** current
-- **Updated:** 2026-11-07
+- **Updated:** 2026-12-14
 - **Sources:** distilled from a Godot project's working-practice and multi-agent lessons; see the individual pages for sources
 
 These habits apply in any project. A project's own rules override them.
@@ -18,6 +20,7 @@ These habits apply in any project. A project's own rules override them.
 - Measuring a layout or a fix: read [measurement-and-probes.md](measurement-and-probes.md).
 - Judging a reviewer's claims or a progress report: read [review-adjudication.md](review-adjudication.md).
 - Using a local `.ref/` folder: read [shared-ref-area.md](shared-ref-area.md).
+- Labelling a file or checking a repository before it goes public: read [information-classification.md](information-classification.md).
 
 
 ## Children
@@ -37,3 +40,4 @@ These habits apply in any project. A project's own rules override them.
 | [review-adjudication.md](review-adjudication.md) | How do I judge a reviewer's claim, write a review note, and measure progress? |
 | [shared-ref-area.md](shared-ref-area.md) | What may a local `.ref/` folder hold, and what must never go in it? |
 | [owner-words-in-docs.md](owner-words-in-docs.md) | How do I ask the owner, and where may owner words appear in a project? |
+| [information-classification.md](information-classification.md) | Which labels decide what may enter a public repository, and how does the gate enforce them? |

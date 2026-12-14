@@ -1,5 +1,7 @@
 # Migration execution after owner approval
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** In what order does an approved migration create the skeleton, move, weave, relocate and re-point files?
 - **Keywords:** execute, skeleton, git mv, pure renames, weave, split, merge, shed, helpers, relocate, inbound references, conventions, agent-instruction section, commit, transitions, Phase 3
 - **Status:** current

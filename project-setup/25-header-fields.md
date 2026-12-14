@@ -1,5 +1,7 @@
 # Header fields
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which fields does every page's header carry, and what form does each field take?
 - **Keywords:** header, title, Scope, Keywords, Status, Updated, Sources, Sign-off, header block, field rules, stage label, date, YYYY-MM-DD, agent files exempt
 - **Status:** current

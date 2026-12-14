@@ -1,5 +1,7 @@
 # Sign-off rules
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Who signs off work, what counts as a sign-off, and which records must carry one?
 - **Keywords:** sign-off, owner sign-off, commence, accept, defer, cancel, reference, date, quote, migration proposal, unsure, infer, transition, register entry, chronicle, forge index, horizon item, lore index
 - **Status:** current

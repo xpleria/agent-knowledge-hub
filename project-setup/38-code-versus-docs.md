@@ -1,5 +1,7 @@
 # Code versus docs: which side is wrong when they disagree
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** When the code and a docs page disagree, which side is wrong, and what is done about it?
 - **Keywords:** code versus docs, normative, descriptive, conflict, defect, owner ruling, ambiguous rule, migration conflict, fix neither side, code is wrong, stop and ask
 - **Status:** current
