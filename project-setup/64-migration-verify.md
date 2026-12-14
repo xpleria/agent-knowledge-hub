@@ -1,5 +1,7 @@
 # Migration verification checklist
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which checks must pass, and which results must be reported, before a migration counts as done?
 - **Keywords:** verify, checklist, names, numbering, indexes, headers, sign-off field, links, stale references, status words, grep, sidecars, thresholds, build, test, agent section, git status, Phase 4
 - **Status:** current

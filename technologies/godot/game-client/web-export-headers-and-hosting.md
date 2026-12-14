@@ -1,5 +1,7 @@
 # Web export headers, cache and upload (technology: Godot 4.x, facet: game client, observed on 4.7)
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot, facet game client: which HTTP headers, cache settings and upload checks does a threaded Web export need on the host, and what does a host that lacks them look like?
 - **Keywords:** Godot 4, Web export, threaded wasm, SharedArrayBuffer, cross-origin isolation, COOP, COEP, Cross-Origin-Resource-Policy, Cache-Control, no-store, Apache, .htaccess, 403, FTPS, 451, hash read-back, served headers
 - **Status:** current

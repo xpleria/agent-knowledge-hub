@@ -1,5 +1,7 @@
 # Forge topic file set
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which files does a forge topic folder hold, which are required, and when is each one created?
 - **Keywords:** forge topic, file set, index, playbook, plan, progress, decisions, open questions, findings, defects, log, evidence, commencement, claim, unverified, 00, 10, 20, 30, 40, 99
 - **Status:** current

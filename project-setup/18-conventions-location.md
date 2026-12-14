@@ -1,5 +1,7 @@
 # Where a project's documentation conventions live
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Where is each part of the documentation convention written, so that every rule is stated once?
 - **Keywords:** Documentation conventions, docs/README.md, agent-docs/README.md, AGENTS.md, summary, link, copy, single source, naming, numbering, thresholds, overrides
 - **Status:** current

@@ -1,5 +1,7 @@
 # Proposed decisions: where they live and how their IDs are assigned
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Where does a proposed decision live until it is accepted, and which permanent ID does it take on acceptance?
 - **Keywords:** proposed decision, decision record, ADR, permanent ID, reserved ID, ID allocation, next free ID, decisions tier, forge, horizon, Proposed status, migration
 - **Status:** current

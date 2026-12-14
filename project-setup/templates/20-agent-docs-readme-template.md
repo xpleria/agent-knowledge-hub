@@ -1,5 +1,7 @@
 # agent-docs
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What does the work-lifecycle tree hold, and how does an agent move through it?
 - **Keywords:** agent-docs, lore, forge, horizon, chronicle, lifecycle, work tracking, progress, index, sign-off, transitions
 - **Status:** current

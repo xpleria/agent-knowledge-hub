@@ -1,5 +1,7 @@
 # Uppercase names and root files
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which files keep uppercase names, and how is an unfamiliar root file classified before it is treated as documentation?
 - **Keywords:** uppercase, README.md, AGENTS.md, CLAUDE.md, IDEA.md, LICENSE, CONTRIBUTING.md, CHANGELOG.md, root file, agent file, conventional name, loose documentation, PLAN.md, TODO.md, NOTES.md, notes, wiki, design
 - **Status:** current

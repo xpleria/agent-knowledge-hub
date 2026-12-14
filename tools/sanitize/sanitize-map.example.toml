@@ -1,0 +1,6 @@
+# Replace these placeholders locally; never commit the actual map.
+[replace]
+'<REAL_VALUE>' = '<PLACEHOLDER>'
+
+[deny]
+example = '<PRIVATE_WORD>'

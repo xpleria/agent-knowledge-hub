@@ -1,5 +1,7 @@
 # One question per file and citations
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How many questions may one file answer, how are headings and statement kinds kept apart, and how is code cited?
 - **Keywords:** one question, one fact, headings, disambiguating nouns, retrieval, statement kinds, decision vs measurement, normative vs descriptive, rationale vs procedure, fact vs status, code citation, path, symbol, line anchor, re-check
 - **Status:** current

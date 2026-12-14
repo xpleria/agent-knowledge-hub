@@ -1,5 +1,7 @@
 # Forge topic index: <Topic name>
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What is this workstream's goal and scope, and which file answers which question?
 - **Keywords:** <topic slug>, forge, index, goal, scope, status, reading guide, map
 - **Status:** <forge: active | paused | blocked>

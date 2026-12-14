@@ -1,5 +1,7 @@
 # <Project name> agent instructions
 
+classification: [ATTN-PUBLIC]
+
 <!-- Hub template: project-setup/templates/10-agents-md-template.md. Placement, verbatim copies and reconciling existing text: project-setup/65-agent-instruction-section.md. Verbatim copies of this file: <paths, or none>. -->
 
 ## Project

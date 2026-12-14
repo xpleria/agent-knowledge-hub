@@ -1,5 +1,7 @@
 # Index format
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What must a folder's `00-<folder-slug>-index.md` contain, and how is its table laid out?
 - **Keywords:** index, 00 index, folder index, reading guide, children table, one row per child, status column, map, disclosure, root README, tree root, summary, no substance
 - **Status:** current

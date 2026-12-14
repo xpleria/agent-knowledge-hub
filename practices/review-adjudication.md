@@ -1,5 +1,7 @@
 # Review adjudication: a claim is a hypothesis until checked
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How do I judge a reviewer's claims, review notes and progress reports, so that a wrong claim is caught and progress is not inflated?
 - **Keywords:** review, reviewer, adjudicate, hypothesis, verdict, anchor, alternative, review note, point, measurement, ratio, progress, line count, placeholder, score zero, percentage, component table
 - **Status:** current

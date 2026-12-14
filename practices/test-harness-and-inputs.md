@@ -1,5 +1,7 @@
 # Test harness and inputs: drive the rules, do not fake coverage
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How should a test harness drive the product, and which fixtures and random inputs count as coverage?
 - **Keywords:** harness, driver, helper, waiting on, local actor, staged fixture, hand played, coverage, randomness, injected seed, construct the deal, automated actor, projection, hidden information, same view
 - **Status:** current

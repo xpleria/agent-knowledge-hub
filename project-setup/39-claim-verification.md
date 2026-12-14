@@ -1,5 +1,7 @@
 # Verifying a claim before it enters docs
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What must a claim be checked against before it is written into `docs/`, and where does an unverified claim go?
 - **Keywords:** verify, verification, to verify, unverified claim, not determinable, status line, git history, tests, owner ruling, forge, horizon, claim
 - **Status:** current

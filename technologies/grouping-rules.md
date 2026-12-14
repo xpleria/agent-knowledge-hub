@@ -1,5 +1,7 @@
 # Grouping rules for technology pages
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology-specific knowledge: when do I open a technology, a facet or a page, where does cross-facet content go, and how does it differ from practices and recall?
 - **Keywords:** technology, facet, shared, grouping, folder, naming, traps, index, practices, recall, Godot, dotnet
 - **Status:** current

@@ -1,5 +1,7 @@
 # Owner questions and owner words
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How should an agent put a question to the owner, and where may the owner's own words appear in a project?
 - **Keywords:** owner question, decision, options, recommendation, owner words, quote, neutral wording, decision date, sign-off, accepted, confirmed, works, fixed, standing list, pending, stale premise, scope change, close-out
 - **Status:** current

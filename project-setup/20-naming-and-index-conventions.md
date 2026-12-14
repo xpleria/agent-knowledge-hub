@@ -1,5 +1,7 @@
 # Naming conventions
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How are the names of files, folders and evidence files built in a project's docs and agent-docs trees?
 - **Keywords:** naming, slug, lowercase, hyphen, role words, index, plan, progress, playbook, findings, decisions, log, evidence, notes, suffix, version, date, unique name, unambiguous
 - **Status:** current

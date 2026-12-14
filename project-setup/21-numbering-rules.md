@@ -1,5 +1,7 @@
 # Numbering rules
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What do the number prefixes in a project directory mean, and which entries are exempt from reading-order numbers?
 - **Keywords:** numbering, NN prefix, reading order, gaps, 00 index, 99 evidence, permanent ID, ADR, decision record, promote, promoted folder, encoded parent number, exempt, evidence files, requirement ID
 - **Status:** current

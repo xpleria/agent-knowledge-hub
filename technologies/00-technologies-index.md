@@ -1,5 +1,7 @@
 # Technologies index
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which technology-specific knowledge exists, and how is it grouped by technology, facet and page?
 - **Keywords:** technologies, technology, facet, Godot, dotnet, game engine, traps, index, grouping, tool-specific, labelled
 - **Status:** current

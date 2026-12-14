@@ -1,5 +1,7 @@
 # Project setup index
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How is a new project's documentation laid out, and which starter files and steps bootstrap or migrate it from the hub?
 - **Keywords:** project setup, bootstrap, new project, migration, docs, agent-docs, lifecycle, lore, forge, horizon, chronicle, naming, index, templates, acceptance, deploy, versioning, release, git
 - **Status:** current

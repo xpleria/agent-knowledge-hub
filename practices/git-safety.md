@@ -1,5 +1,7 @@
 # Git safety
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How do I undo, reset or set aside work in a git repository without losing anything the owner or another agent wrote?
 - **Keywords:** git, checkout, restore, reset, discard, stash, push -u, worktree, uncommitted work, safe revert, force push, amend, local commits, remote
 - **Status:** current

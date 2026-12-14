@@ -21,6 +21,7 @@ These habits apply in any project. A project's own rules override them.
 - Judging a reviewer's claims or a progress report: read [review-adjudication.md](review-adjudication.md).
 - Choosing a model for a role: read [model-evaluation.md](model-evaluation.md); for crews, see [../crew/00-crew-index.md](../crew/00-crew-index.md).
 - Using a local `.ref/` folder: read [shared-ref-area.md](shared-ref-area.md).
+- Labelling a file or checking a repository before it goes public: read [information-classification.md](information-classification.md).
 
 
 ## Children
@@ -41,3 +42,4 @@ These habits apply in any project. A project's own rules override them.
 | [model-evaluation.md](model-evaluation.md) | How do I evaluate candidate models for a crew role on my own task set? |
 | [shared-ref-area.md](shared-ref-area.md) | What may a local `.ref/` folder hold, and what must never go in it? |
 | [owner-words-in-docs.md](owner-words-in-docs.md) | How do I ask the owner, and where may owner words appear in a project? |
+| [information-classification.md](information-classification.md) | Which labels decide what may enter a public repository, and how does the gate enforce them? |
