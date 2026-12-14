@@ -1,9 +1,11 @@
 # How to contribute to the hub
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What does an agent do when it learns something worth keeping, and how does it avoid duplicating existing pages?
 - **Keywords:** contribute, add page, update page, index, recall entry, duplicate, invariant, project-specific, size, header
 - **Status:** current
-- **Updated:** 2026-11-07
+- **Updated:** 2026-12-14
 - **Sources:** this hub's `AGENTS.md`; the page-size and header rules in `AGENTS.md`
 
 ## Decide whether the fact belongs here
@@ -23,7 +25,7 @@
 
 ## Find an existing home first
 
-1. Search: `grep -ril "<keyword>" recall/ roles/ practices/ project-setup/ technologies/`
+1. Search: `grep -ril "<keyword>" recall/ roles/ practices/ crew/ project-setup/ technologies/`
 2. If a page already covers the subject, update that page. Add a rule only once.
 3. If an entry already describes the scenario, add a line to it rather than a new file.
 

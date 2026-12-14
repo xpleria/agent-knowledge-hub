@@ -1,9 +1,11 @@
 # Roles index
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which role-specific guidance applies to the role an agent holds, and which page to read for it?
 - **Keywords:** roles, orchestrator, implementer, documentation writer, tester, subagent, delegation, role, handoff, evidence
 - **Status:** current
-- **Updated:** 2026-11-07
+- **Updated:** 2026-12-14
 - **Sources:** distilled from a Godot project's agent role lessons, generalised to be project-agnostic
 
 One agent may hold several roles. Read the page for each role you hold. A subagent that
@@ -19,6 +21,8 @@ was briefed for one job usually holds one role, and its brief names it. Project 
   read [documentation-writer.md](documentation-writer.md).
 - **Tester** (writes tests, captures evidence, verifies deploys): read
   [tester.md](tester.md).
+- **A crew of several agents** (role cards, subagent tiers, routing, messages): read
+  [../crew/00-crew-index.md](../crew/00-crew-index.md).
 
 ## Children
 

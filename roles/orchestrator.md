@@ -1,9 +1,11 @@
 # Orchestrator: brief, sequence, verify, report
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How does an orchestrator brief, sequence, verify and report on delegated work so the owner gets verified results and no agent overwrites another?
 - **Keywords:** orchestrator, delegation, subagent brief, steer, one writer per tree, self-report, verification, continuation, denied command, deploy order, owner question, standing list, verbatim, acceptance
 - **Status:** current
-- **Updated:** 2026-11-07
+- **Updated:** 2026-12-14
 - **Sources:** distilled from a Godot project's orchestration lessons and agent role lessons; see also `practices/delegation-briefs.md`
 
 ## Delegate and sequence
@@ -32,7 +34,7 @@
 ## Handle denials and protected files
 
 - If a subagent's command is denied, it stops and reports the exact command, its purpose and why it is safe. The orchestrator verifies that, then runs the command itself so the owner sees the approval prompt.
-- Auto-denied patterns (these stop a run without an approval prompt): heredocs, inline interpreters (`python -c`, `node -e`, `bash -c`), bulk in-place rewrites (`sed -i`, `perl -pi`), recursive deletes (`rm -rf`), and an edit chained to a run.
+- Many harnesses gate or auto-deny risky command shapes; check your harness's approval policy. A typical set of patterns that stop a run without an approval prompt: heredocs, inline interpreters (`python -c`, `node -e`, `bash -c`), bulk in-place rewrites (`sed -i`, `perl -pi`), recursive deletes (`rm -rf`), and an edit chained to a run.
 - Workaround: edit with the file tools (read, patch, write). Before a risky edit, copy the file to a backup; to undo, copy the backup back and confirm with `cmp` that the two are identical. Never undo with `git checkout`.
 - Protected instruction files are edited by the orchestrator, after the running implementer has finished, and only when the owner has approved. A denied write is not retried by another route.
 
