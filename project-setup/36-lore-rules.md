@@ -1,5 +1,7 @@
 # Lore rules
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What belongs in lore, how is lore organised and woven, and what must lore never hold?
 - **Keywords:** lore, lessons, pitfalls, rejected options, rationale, verification methods, newcomer context, woven, merge, deduplicate, replace in place, delete dead, reversal, sources, re-check, no status, subject
 - **Status:** current

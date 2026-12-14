@@ -1,5 +1,7 @@
 # Forge progress: <Topic name>
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What is the current state of this workstream, and what are the next actions?
 - **Keywords:** <topic slug>, progress, status, verified, built but unverified, broken, blockers, next actions, standing list, pending docs, awaiting owner check, blocked, queued
 - **Status:** <forge: active | paused | blocked>

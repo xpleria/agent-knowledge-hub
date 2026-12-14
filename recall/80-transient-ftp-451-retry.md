@@ -1,10 +1,12 @@
 # Transient FTP 451 on upload: retry the same script
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What should an agent do when a deploy upload fails with a transient 451 error?
 - **Keywords:** FTP, FTPS, 451, transient, retry, upload, index.pck, served hash, deploy, transport
 - **Status:** current
 - **Updated:** 2026-11-01
-- **Source project:** ganvchi-court
+- **Source project:** a multiplayer Godot game
 
 ## What happened
 

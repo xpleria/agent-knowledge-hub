@@ -1,5 +1,7 @@
 # Evidence and helpers
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Where does evidence live, which evidence is kept, and where do helper programs go?
 - **Keywords:** evidence, evidence files, 99 evidence folder, screenshots, text measurements, probe output, helper, probe, tooling folder, tools, throwaway, sidecar, cache, gitignore, exclusion, evidence levels, verification level
 - **Status:** current

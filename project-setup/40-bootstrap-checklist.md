@@ -1,5 +1,7 @@
 # Bootstrap checklist for a new project
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What does an agent create, in what order, when it sets up a new project to use the hub's conventions?
 - **Keywords:** bootstrap, new project, setup, checklist, AGENTS.md, docs, agent-docs, forge, horizon, lore, chronicle, templates, gitignore, secrets, first commit
 - **Status:** current

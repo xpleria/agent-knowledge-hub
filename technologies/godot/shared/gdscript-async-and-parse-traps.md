@@ -1,5 +1,7 @@
 # GDScript async, parse and resource traps (technology: Godot 4.x, facet: shared, observed on 4.7)
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot, facet shared (applies to every facet): which GDScript coroutine, parse, preload, JSON and resource-import behaviours have caught a Godot project out, and what is the safe pattern for each?
 - **Keywords:** GDScript, await, coroutine, parse error, real_ prefix, preload, const, --check-only, dependency closure, load(), JSON.parse_string, JSON.new, engine error, res://, .uid sidecar, import, probe, Godot 4
 - **Status:** current

@@ -1,5 +1,7 @@
 # Godot index
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot: which Godot facets and pages exist, and which one should I open for the work at hand?
 - **Keywords:** Godot, Godot 4, game engine, GDScript, GUT, Windows, traps, UI, layout, input, web export, game client, game server, shared, facet
 - **Status:** current

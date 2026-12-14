@@ -1,5 +1,7 @@
 # Godot on Windows from a POSIX shell (technology: Godot 4.x, facet: shared, observed on Windows with Git Bash)
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot, facet shared (applies to every facet): when a Windows build of the Godot editor or console binary is run from a POSIX shell such as Git Bash, which path form must it receive, and what fails when it does not?
 - **Keywords:** Godot console binary, Windows, Git Bash, MSYS, POSIX path, /tmp, err=7, scratch path, path translation, native program, headless, save
 - **Status:** current

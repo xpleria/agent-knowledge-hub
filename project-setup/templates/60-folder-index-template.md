@@ -1,5 +1,7 @@
 # Folder index: <Folder name>
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What does this folder cover, and which child answers which question?
 - **Keywords:** <folder slug>, index, reading guide, children, map, <other searchable terms>
 - **Status:** <current for docs pages and tree-root README.md files; for an agent-docs stage index, the stage label from project-setup/26-status-vocabulary.md, never `current`>

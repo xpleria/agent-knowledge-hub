@@ -1,5 +1,7 @@
 # Transitions
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which document transition does each owner sign-off trigger, and what happens in the same session?
 - **Keywords:** transitions, commencement, acceptance, partial acceptance, deferral, cancellation, weave, shed, forge topic deletion, horizon, lore, chronicle, same session, progress file
 - **Status:** current

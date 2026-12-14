@@ -1,5 +1,7 @@
 # Chronicle entry: <Topic title>
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which forge topic closed, when, and where did its facts, lessons and deferred items go?
 - **Keywords:** <topic slug>, closed, acceptance, sign-off, commit range, facts moved, lessons moved, deferred
 - **Status:** chronicle

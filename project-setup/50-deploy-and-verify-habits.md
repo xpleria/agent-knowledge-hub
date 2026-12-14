@@ -1,5 +1,7 @@
 # Deploy and verify habits
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How should a project deploy and prove a deploy is live, without leaking secrets or trusting a status code alone?
 - **Keywords:** deploy, verify, served hash, SHA-256, HTTP 200, evidence level, FTPS, certificate, secrets, env file, gitignore, known state, commit before deploy, cache, no-store, rollback, dry run, versioning, version source, release channel, dev channel, release guard, annotated tag, changelog, build stamp, release date, served label
 - **Status:** current

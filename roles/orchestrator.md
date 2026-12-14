@@ -1,5 +1,7 @@
 # Orchestrator: brief, sequence, verify, report
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How does an orchestrator brief, sequence, verify and report on delegated work so the owner gets verified results and no agent overwrites another?
 - **Keywords:** orchestrator, delegation, subagent brief, steer, one writer per tree, self-report, verification, continuation, denied command, deploy order, owner question, standing list, verbatim, acceptance
 - **Status:** current

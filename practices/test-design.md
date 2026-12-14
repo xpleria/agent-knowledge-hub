@@ -1,5 +1,7 @@
 # Test design: assert the rule, not the current behaviour
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What should a test assert, so that a green run means the rule holds, and which assertions can pass by accident?
 - **Keywords:** test design, rule text, oracle, assertion, specific outcome, disjunction, positive path, guard, conservation invariant, floor, threshold, value, false pass
 - **Status:** current

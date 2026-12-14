@@ -1,10 +1,12 @@
 # Two writers in one tree tangled commits
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What went wrong when two agents edited one working tree at the same time, and how is it prevented?
 - **Keywords:** two writers, one writer per tree, concurrent edits, tangled commits, collision, CRLF, line endings, queue
 - **Status:** current
 - **Updated:** 2026-11-01
-- **Source project:** ganvchi-court
+- **Source project:** a multiplayer Godot game
 
 ## What happened
 

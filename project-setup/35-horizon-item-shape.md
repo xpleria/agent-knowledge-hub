@@ -1,5 +1,7 @@
 # Horizon item shape
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What is the minimum shape of a horizon item, when does it grow into a folder, and how does it leave horizon?
 - **Keywords:** horizon, item, single file, NN-slug.md, origin, raised by, constraints, prerequisites, what is needed to start, open questions, owner's words, commencement, promotion, folder, delete, pointer stub, numbering, intended sequence, dependency
 - **Status:** current

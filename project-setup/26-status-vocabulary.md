@@ -1,5 +1,7 @@
 # Status vocabulary
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which Status values may a page carry, and what does a Status value not mean?
 - **Keywords:** status, status values, stage label, current, lore, forge active, forge paused, forge blocked, horizon deferred, horizon idea, chronicle, paused versus deferred, awaiting owner check, standing list, progress file
 - **Status:** current

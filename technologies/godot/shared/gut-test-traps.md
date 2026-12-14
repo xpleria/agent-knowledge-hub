@@ -1,5 +1,7 @@
 # GUT test-framework traps (technology: Godot 4.x with GUT, facet: shared, observed on 4.7)
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot, facet shared (applies to every facet): which GUT test-framework and test-runner behaviours have caught a Godot project out, and what is the safe pattern for each?
 - **Keywords:** GUT, gut test, risky test, assertion, static, teardown, after_each, await frame, orphan node, source-slicing, timed test, fake clock, injected clock, script count, parse check, --check-only, headless, test_*.gd
 - **Status:** current

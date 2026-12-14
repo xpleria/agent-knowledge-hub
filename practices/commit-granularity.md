@@ -1,5 +1,7 @@
 # Commit granularity
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How much work belongs in one commit, so that each commit is reviewable and no commit is broken on its own?
 - **Keywords:** commit, granularity, one idea, split, merge, fixup, squash, rename, git mv, index row, links, message, folder, concern, delegated run, pushed history, rewrite
 - **Status:** current

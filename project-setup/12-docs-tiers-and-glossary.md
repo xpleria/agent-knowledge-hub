@@ -1,5 +1,7 @@
 # Docs tiers and glossary
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which tier folders does a project's `docs/` tree use, in what authority order, and where does its glossary go?
 - **Keywords:** docs tiers, tier folders, authority order, ground-truth, requirements, architecture, development, testing, user guide, decisions, glossary, renamed terms, normative, descriptive
 - **Status:** current

@@ -1,5 +1,7 @@
 # Delegation briefs
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What must a brief to a delegated agent contain so it can finish the job without guessing and without overclaiming?
 - **Keywords:** brief, delegation, subagent, self-contained, success criteria, hard rules, verbatim, report format, item order, not done, steer, denied command, heredoc, review note
 - **Status:** current

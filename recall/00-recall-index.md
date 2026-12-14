@@ -1,5 +1,7 @@
 # Recall index
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** How does an agent find a past scenario or lesson in the recall journal when the owner asks for it?
 - **Keywords:** recall, remember, search, grep, journal, scenario, lesson, index, keywords, source project
 - **Status:** current

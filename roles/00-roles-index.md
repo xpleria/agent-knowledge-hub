@@ -1,5 +1,7 @@
 # Roles index
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which role-specific guidance applies to the role an agent holds, and which page to read for it?
 - **Keywords:** roles, orchestrator, implementer, documentation writer, tester, subagent, delegation, role, handoff, evidence
 - **Status:** current

@@ -1,5 +1,7 @@
 # Docs and agent-docs structure: settled facts versus work
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What belongs in a project's `docs/` tree and what belongs in its `agent-docs/` tree?
 - **Keywords:** docs, agent-docs, settled facts, normative, descriptive, authority order, lore, forge, horizon, chronicle, work lifecycle, boundary, one-way links
 - **Status:** current

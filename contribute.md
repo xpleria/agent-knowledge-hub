@@ -1,9 +1,11 @@
 # How to contribute to the hub
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What does an agent do when it learns something worth keeping, and how does it avoid duplicating existing pages?
 - **Keywords:** contribute, add page, update page, index, recall entry, duplicate, invariant, project-specific, size, header
 - **Status:** current
-- **Updated:** 2026-11-07
+- **Updated:** 2026-12-14
 - **Sources:** this hub's `AGENTS.md`; the page-size and header rules in `AGENTS.md`
 
 ## Decide whether the fact belongs here
@@ -49,3 +51,12 @@
 - The one exception is a dated record, such as a project's chronicle entry (see
   `project-setup/templates/50-chronicle-entry-template.md`). It is corrected only by a dated
   note at its end, never by rewriting the text above.
+
+## Public gate
+
+- Every markdown file except `AGENTS.md` carries `classification: [ATTN-PUBLIC]` under its title. Rules: [practices/information-classification.md](practices/information-classification.md).
+- Install the pre-push hook once per clone: `python tools/sanitize/install_hook.py`. It sets `core.hooksPath` to `tools/hooks`.
+- Run the gate before you push: `python tools/sanitize/check_public.py` for the tip, `python tools/sanitize/check_public.py --history` for every ref. Add `--labels` to also require the label line.
+- Local denylist: copy `tools/sanitize/sanitize-map.example.toml` to `.local/sanitize-map.toml` (gitignored) and fill the `[deny]` table. CI reads the same values, one per line, from the `AKH_DENYLIST` secret.
+- Run the unit tests with `python -m unittest discover -s tools/sanitize/tests`.
+- Fix a finding in the page. Do not allowlist a tip finding.

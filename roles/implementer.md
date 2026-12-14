@@ -1,5 +1,7 @@
 # Implementer: measure first, then check the traps
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** What must an implementer measure and check before calling a change done, and which traps does the generic loop not spell out?
 - **Keywords:** implementer, reproduce, measure, failing test first, mutation check, fresh build, relayout, input, modal, layer, pointer events, wall-clock lock, protected files, tooling, discard, stash
 - **Status:** current

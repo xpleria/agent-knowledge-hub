@@ -1,5 +1,7 @@
 # Git rules for project work: commits, pushes and undo
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which git actions may an agent take in a project without asking, and how are commits, pushes and undo kept safe?
 - **Keywords:** git, commit, local commit, push, remote, force push, amend, stash, checkout, restore, reset, rename, git mv, uncommitted work, one writer, stop and ask, deploy, permission, tag
 - **Status:** current

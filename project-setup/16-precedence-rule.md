@@ -1,5 +1,7 @@
 # Precedence between the hub, a project's agent file and its conventions
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which rule wins when the hub, a project's agent file and its documentation conventions disagree?
 - **Keywords:** precedence, override, hub governs, documentation layout, AGENTS.md wins, Documentation conventions, threshold override, conflict, owner, ask
 - **Status:** current

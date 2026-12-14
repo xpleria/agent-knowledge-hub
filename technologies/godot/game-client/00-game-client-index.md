@@ -1,5 +1,7 @@
 # Godot game-client facet index
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Technology Godot, facet game client: which Godot pages cover the client's UI, layout and input, and its Web export, and which one should I open?
 - **Keywords:** Godot, game client, UI, layout, Control, input, Web export, export templates, headers, hosting, runtime check, browser, licence, PWA, index
 - **Status:** current

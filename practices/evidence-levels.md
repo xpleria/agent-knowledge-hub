@@ -1,5 +1,7 @@
 # Evidence levels: what each check proves and what it does not
 
+classification: [ATTN-PUBLIC]
+
 - **Scope:** Which evidence levels exist for a claim that work is verified, and what does each one fail to prove?
 - **Keywords:** evidence level, headless suite, served artefact, deploy transfer, shipped behaviour, runtime check, browser flow interaction, device review, does not prove, overclaim, hash, served bytes
 - **Status:** current
