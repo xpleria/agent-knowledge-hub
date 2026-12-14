@@ -64,6 +64,7 @@ agent-knowledge-hub/
   harnesses/       mappings to specific agent harnesses (in preparation)
   project-setup/   bootstrap guide and templates/
   technologies/    technology-specific pages: technology -> facet -> page, clearly labelled
+  tools/           public gate: secret, name and history checks (see contribute.md)
 ```
 
 ## Boundary
