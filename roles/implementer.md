@@ -5,7 +5,7 @@ classification: [ATTN-PUBLIC]
 - **Scope:** What must an implementer measure and check before calling a change done, and which traps does the generic loop not spell out?
 - **Keywords:** implementer, reproduce, measure, failing test first, mutation check, fresh build, relayout, input, modal, layer, pointer events, wall-clock lock, protected files, tooling, discard, stash
 - **Status:** current
-- **Updated:** 2026-11-07
+- **Updated:** 2026-12-14
 - **Sources:** distilled from a Godot project's implementation runs; technology specifics are in `technologies/`; see `recall/` for the scenarios behind each rule
 
 ## Loop
@@ -34,6 +34,6 @@ classification: [ATTN-PUBLIC]
 
 - Fix only what the owner asked for. Report adjacent findings separately.
 - Decide where each rule is enforced: the rules layer, the UI, or automation. Actors other than the UI must go through the same check.
-- Never run recursive deletes or chained one-liners in a subagent brief. Use the file tools and plain single commands; the auto-denied patterns and their workaround are in [orchestrator.md](orchestrator.md). See `recall/20-auto-denied-recursive-delete-stopped-run.md`.
+- Never run recursive deletes or chained one-liners in a subagent brief. Use the file tools and plain single commands; in harnesses that gate such commands, the denied patterns and their workaround are in [orchestrator.md](orchestrator.md). See `recall/20-auto-denied-recursive-delete-stopped-run.md`.
 - Discard nothing with `git checkout`, `git restore` or `git reset`. Use `git stash push -u -m <name>`.
 - Do not edit protected instruction files. Report the needed change to the orchestrator.

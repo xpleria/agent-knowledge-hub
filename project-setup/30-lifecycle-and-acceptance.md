@@ -30,7 +30,7 @@ classification: [ATTN-PUBLIC]
 
 ## Lessons are woven, not dumped
 
-- When a topic finishes, fold each lesson into the matching lore subject, deduplicate it, and state the current truth.
+- While a topic runs, its lessons go to its active-lore file. When it finishes, select the ones still relevant and fold each into the matching lore subject, deduplicate it, and state the current truth.
 - Keep a one-line reversal ("tried X, failed because Y, now Z") only where it prevents a repeat.
 - Lore holds no status, plans or open items.
 
